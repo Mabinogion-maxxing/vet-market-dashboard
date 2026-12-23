@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest
+# scripts/build_clinics.py
+shapely==2.1.2

@@ -1,0 +1,26 @@
+{
+  "raw_rows": 20262,
+  "clean_rows": 18227,
+  "excluded": {
+    "human_veterans_services": 197,
+    "grooming_boarding_or_supply": 71,
+    "pet_store": 35,
+    "outside_us": 24,
+    "school_or_office": 8
+  },
+  "corrections": {
+    "longitude_sign_fixed": 1,
+    "owner_spellings_merged": 143,
+    "generic_phrase_was_owner": 79,
+    "cityvet_false_matches": 22,
+    "independent_was_a_chain": 255,
+    "wrong_chain_corrected": 26,
+    "duplicate_listings_merged": 1700
+  },
+  "ownership_evidence": {
+    "No owner found": 8169,
+    "Company list": 5580,
+    "Name match only": 3673,
+    "Brand match": 805
+  }
+}
